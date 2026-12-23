@@ -1,14 +1,23 @@
 {
     "name": "atldays/sitemap-parser",
-    "description": "Parse XML sitemaps, indexes and gzip streams with bounded traversal and PSR-18 HTTP clients.",
+    "description": "PHP sitemap parser for XML sitemaps, nested sitemap indexes and gzip files. Read URLs and metadata from HTTP, XML strings or streams with XMLReader and PSR-18.",
     "keywords": [
-        "atldays",
         "sitemap",
+        "sitemap-parser",
+        "sitemap.xml",
+        "xml-sitemap",
         "sitemap-index",
+        "sitemaps",
+        "php",
+        "xml",
+        "xml-parser",
         "xmlreader",
-        "parser",
         "gzip",
-        "psr-18"
+        "psr-18",
+        "guzzle",
+        "seo",
+        "web-crawling",
+        "atldays"
     ],
     "type": "library",
     "license": "MIT",

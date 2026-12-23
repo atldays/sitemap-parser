@@ -5,7 +5,7 @@
 [![CI](https://img.shields.io/github/actions/workflow/status/atldays/sitemap-parser/ci.yml?style=for-the-badge&label=CI)](https://github.com/atldays/sitemap-parser/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE.md)
 
-`atldays/sitemap-parser` reads XML sitemaps and sitemap indexes from URLs, strings and PHP streams. It works with plain XML and gzip, with or without a framework.
+`atldays/sitemap-parser` is a PHP library for reading XML sitemaps, nested sitemap indexes and gzip-compressed `.xml.gz` files. Pass an HTTP URL, an XML string or a PHP stream to extract page URLs, last modification dates, change frequencies and priorities.
 
 Use `parse()` when you want to choose individual files from an index. Use `urls()` to walk nested sitemaps and receive typed URL records in document order.
 
@@ -13,11 +13,10 @@ Use `parse()` when you want to choose individual files from an index. Use `urls(
 
 Requires PHP 8.2 or newer with libxml, XMLReader and zlib. Composer installs Guzzle as the default HTTP client.
 
-Until the first tagged release, install the development branch directly from GitHub.
+Install the stable package from [Packagist](https://packagist.org/packages/atldays/sitemap-parser).
 
 ```bash
-composer config repositories.sitemap-parser vcs https://github.com/atldays/sitemap-parser.git
-composer require atldays/sitemap-parser:dev-master
+composer require atldays/sitemap-parser:^1.0
 ```
 
 ## Quick Start
