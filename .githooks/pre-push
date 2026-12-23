@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+
+docker run --rm --network none -v "$PWD:/app" -w /app \
+    -e COMPOSER_ALLOW_SUPERUSER=1 "${PHP_IMAGE:-composer:2}" sh -ec 'composer check'

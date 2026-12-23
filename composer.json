@@ -1,0 +1,74 @@
+{
+    "name": "atldays/sitemap-parser",
+    "description": "Parse XML sitemaps, indexes and gzip streams with bounded traversal and PSR-18 HTTP clients.",
+    "keywords": [
+        "atldays",
+        "sitemap",
+        "sitemap-index",
+        "xmlreader",
+        "parser",
+        "gzip",
+        "psr-18"
+    ],
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://github.com/atldays/sitemap-parser",
+    "support": {
+        "issues": "https://github.com/atldays/sitemap-parser/issues",
+        "source": "https://github.com/atldays/sitemap-parser"
+    },
+    "authors": [
+        {
+            "name": "Anjey Tsibylskij",
+            "homepage": "https://github.com/atldays",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "ext-libxml": "*",
+        "ext-xmlreader": "*",
+        "ext-zlib": "*",
+        "guzzlehttp/guzzle": "^7.10",
+        "guzzlehttp/psr7": "^2.8",
+        "psr/http-client": "^1.0",
+        "psr/http-message": "^2.0"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.24",
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^11.5 || ^12.5 || ^13.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Atldays\\Sitemap\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "hooks:install": "git config core.hooksPath .githooks",
+        "test": "vendor/bin/phpunit",
+        "format": "vendor/bin/pint",
+        "format:test": "vendor/bin/pint --test",
+        "check": [
+            "@format:test",
+            "@analyse",
+            "@test"
+        ],
+        "analyse": "vendor/bin/phpstan analyse --memory-limit=512M"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "extra": {
+        "branch-alias": {
+            "dev-master": "1.0.x-dev"
+        }
+    }
+}
